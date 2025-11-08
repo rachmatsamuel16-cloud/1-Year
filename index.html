@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💙</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="anniversary-header">
+        <h1>✨ Happy Anniv 1 Tahun ✨</h1>
+        <h2>Happy Anniversary! 🗓️</h2>
+        <p>Akuu Sayang Bocilkuu 24/7.</p>
+    </header>
+
+    <main class="journal-container">
+        
+        <article class="journal-entry">
+            <div class="ribbon">💙</div>
+            <h3 class="entry-title">Terimakasih Sayang
+            </h3>
+            <p class="entry-date">8 November 2025</p>
+            <div class="entry-content">
+                <p> Aku bersyukur Tuhan sudah kasih kesempatan kita bertemu di tengah tengah kehidupan ini. Dihari kita yang genap setahun ini, aku berdoa untuk kita akan terus bersama sampai dikuburkan berdampingan.</p>
+            </div>
+        </article>
+        <article class="journal-entry">
+            <div class="ribbon">💙</div>
+            <h3 class="entry-title">Beribu Maafku</h3>
+            <p class="entry-date">8 November 2024-8 November 2025</p>
+            <div class="entry-content">
+                <p>Dalam setahun ini, entah berapa ribu kata maaf yang kita lontarkan. Sayang, aku minta maaf karna sering buat kamu sedih, kecewa, dan lain lain. Tapi ada suatu hal yang pasti, sayang ku, peduli ku, cinta ku, itu semua asli sayang. Mungkin kamu merasa kepedulianku berkurang, atau  rasa sayangku berkurang, sesungguhnya itu ga benar adanya sayang. Sayang ku, peduli ku, dan cinta ku ga akan pernah berkurang buat kamu. Jangan khawatir aku akan selingkuh atau macam macam, hatiku selalu sebut nama mu sayang.</p>
+            </div>
+        </article>
+
+        <article class="journal-entry">
+            <div class="ribbon">💙</div>
+            <h3 class="entry-title">Hari Ini dan Selamanya</h3>
+            <p class="entry-date">8 November 2025</p>
+            <div class="entry-content">
+                <p>Terima kasih atas segala perhatian, rasa sayang, rasa setia mu padaku. Terimakasih sudah mau terima aku yang penuh kekurangan ini sayang, terimaksih sudah berusaha membentukku untuk menjadi pribadi yang lebih baik lagi. Kita sama sama berusaha melengkapi satu sama lain yaa sayangkuu. Aku paling suka kalau kamu omelin akuu kalau aku buat salahh, hehe. Iloveyou Margareth.</p>
+            </div>
+        </article>
+
+    </main>
+</main>
+
+    <div class="action-section">
+        <button id="surpriseButton" class="anniversary-button">
+            🎁 Klik Sayang!
+        </button>
+    </div>
+
+    <div id="imageStackContainer" class="image-stack-container">
+        
+        <img src="images/img1.jpg"Kenangan 10" class="stacked-image">
+        
+    </div>
+    <footer class="anniversary-footer">
+
+</body>
+    <footer class="anniversary-footer">
+        <p>© 2025 | Happy Anniversary Margareth</p>
+    </footer>
+<footer class="anniversary-footer">
+
+    <script>
+        // 1. Ambil elemen tombol dan wadah gambar
+        const button = document.getElementById('surpriseButton');
+        const imageContainer = document.getElementById('imageStackContainer');
+        const actionSection = document.querySelector('.action-section');
+
+        // 2. Tentukan fungsi yang akan dijalankan saat tombol diklik
+        function showImageStack() {
+            // Tambahkan kelas 'show' pada wadah gambar
+            // Kelas 'show' ini akan mengubah 'display: none' menjadi 'display: block' (lihat CSS)
+            imageContainer.classList.add('show');
+            
+            // Sembunyikan tombol setelah diklik (opsional)
+            actionSection.style.display = 'none';
+
+            // Ganti judul halaman agar lebih personal (opsional)
+            document.title = "Surprise Berhasil! 🎉";
+        }
+
+        // 3. Tambahkan "pendengar acara" (event listener) pada tombol
+        button.addEventListener('click', showImageStack);
+    </script>
+
+</body>
+</html>
+</body>
+</html>
